@@ -1,0 +1,177 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #1e1e1e;
+  color: #e0e0e0;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 18px;
+  margin-bottom: 16px;
+  color: #fff;
+}
+
+.control-panel {
+  max-width: 460px;
+  margin: 0 auto;
+  position: relative;
+}
+
+section {
+  margin-bottom: 14px;
+}
+
+.file-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.file-label {
+  font-size: 13px;
+  color: #aaa;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.recent-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.recent-section label {
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.display-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.display-section label {
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+select {
+  flex: 1;
+  padding: 6px 8px;
+  background: #2a2a2a;
+  color: #e0e0e0;
+  border: 1px solid #444;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+button {
+  padding: 8px 16px;
+  background: #3a3a3a;
+  color: #e0e0e0;
+  border: 1px solid #555;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+button:hover:not(:disabled) {
+  background: #4a4a4a;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.transport-section {
+  display: flex;
+  gap: 8px;
+}
+
+.options-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.options-section label {
+  font-size: 13px;
+  margin-left: 4px;
+}
+
+.options-section select {
+  flex: 0;
+  width: 70px;
+}
+
+.volume-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.volume-section label {
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.volume-section span {
+  font-size: 13px;
+  min-width: 36px;
+  text-align: right;
+}
+
+input[type="range"] {
+  flex: 1;
+  accent-color: #5b9bd5;
+}
+
+.time-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.status-section {
+  font-size: 12px;
+  color: #888;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.shortcuts-hint {
+  font-size: 11px;
+  color: #555;
+}
+
+/* Drag & drop overlay */
+.drop-overlay {
+  display: none;
+  position: absolute;
+  inset: 0;
+  background: rgba(91, 155, 213, 0.15);
+  border: 2px dashed #5b9bd5;
+  border-radius: 8px;
+  justify-content: center;
+  align-items: center;
+  font-size: 16px;
+  color: #5b9bd5;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.drop-overlay.visible {
+  display: flex;
+}

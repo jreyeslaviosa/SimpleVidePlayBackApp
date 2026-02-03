@@ -1,0 +1,40 @@
+{
+  "name": "videoapp",
+  "version": "1.0.0",
+  "description": "Electron fullscreen video player with control and playback windows",
+  "author": "Jaime Reyes",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --mac",
+    "build:win": "electron-builder --win",
+    "build:linux": "electron-builder --linux"
+  },
+  "build": {
+    "appId": "com.videoapp.player",
+    "productName": "VideoApp",
+    "files": [
+      "main.js",
+      "preload.js",
+      "index.html",
+      "control.js",
+      "player.html",
+      "player.js",
+      "styles.css"
+    ],
+    "mac": {
+      "target": "dmg",
+      "category": "public.app-category.video"
+    },
+    "win": {
+      "target": "nsis"
+    },
+    "linux": {
+      "target": "AppImage"
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  }
+}
